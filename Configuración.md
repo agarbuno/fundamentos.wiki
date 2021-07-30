@@ -88,7 +88,7 @@ Ahora entra al servidor de `Rstudio` en `localhost:8787`. Dentro de la interfaz
 gráfica, en particular la terminal de sistema, puedes clonar el repositorio de
 la notas, y **cambiarte a la rama de desarrollo `dev`**. Ver imagen: 
 
-![](images/rstudio-terminal.png)
+![](https://github.com/agarbuno/fundamentos/blob/dev/images/rstudio-terminal.png)
 
 
 Ahora tenemos que preparar el ambiente de `R`. Esto lo haremos de la siguiente forma. 
@@ -103,7 +103,7 @@ y ahora sincronizaremos el contenido del contenedor y volúmenes con la instrucc
 ```{r}
 renv::restore()
 ```
-![](images/rstudio-renv-paths.png)
+![](https://github.com/agarbuno/fundamentos/blob/dev/images/rstudio-renv-paths.png)
 
 ahora te pedirá confirmación para reparar los paquetes que no encuentre. 
 
@@ -144,7 +144,7 @@ install.packages("rmarkdown")
 de manera local. `rmarkdown` es el compilador de las notas.
 
 3. Una vez instalados, reinicia `Rstudio` y abre el repositorio como un projecto.
-![rstudio-project](images/rstudio-project.png)
+![rstudio-project](https://github.com/agarbuno/fundamentos/blob/dev/images/rstudio-project.png)
 
 4. Una vez que estés en el proyecto de las notas, sincroniza tú colección de librerías con las que utilizamos para generar el documento. Esto lo hacemos (la primera vez) con:
 ```{r}
