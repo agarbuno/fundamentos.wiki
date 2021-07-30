@@ -1,1 +1,1 @@
-Welcome to the fundamentos wiki!
+Esta es la wiki de fundamentos!
